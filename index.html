@@ -1,0 +1,1665 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shenzhen Explorer | Nature, city & markets</title><style>
+:root{--ink:#18342f;--muted:#536963;--paper:#f5f6f0;--white:#fff;--line:#dce4dc;--accent:#146c60;--sand:#e9cfa1;--shadow:0 8px 30px #153e2510}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}a{color:var(--accent);text-underline-offset:3px}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d99c42;outline-offset:3px}button{border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:9px 13px}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button.active{background:var(--ink);color:white;border-color:var(--ink)}.top{background:#153f38;color:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #14362a24}.topin{max-width:1250px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.04em}.brand small{display:block;color:#bdd8cb;font-size:11px;font-weight:500;letter-spacing:.1em}nav{display:flex;gap:5px;overflow:auto}nav button{background:transparent;border:0;color:#d9eae0;white-space:nowrap;font-size:13px;padding:8px 12px}nav button.active{background:#e3eee6;color:#173c32}.hero{background:#174a43;color:white;position:relative;overflow:hidden}.hero-inner{max-width:1250px;margin:auto;padding:55px 24px 45px;position:relative;z-index:1}.hero svg{position:absolute;right:0;bottom:0;width:65%;height:100%;opacity:.8}.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:800;text-transform:uppercase;color:#bcdacb}h1{font-size:clamp(38px,6vw,74px);line-height:1.02;margin:12px 0 14px;letter-spacing:-.055em;max-width:750px}h2{font-size:clamp(23px,3vw,34px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;line-height:1.24;margin:0 0 8px;letter-spacing:-.025em}.hero p{max-width:560px;font-size:17px;color:#dcece5}.stats{display:flex;gap:25px;flex-wrap:wrap;margin-top:28px}.stats b{font-size:26px;display:block}.stats span{font-size:12px;color:#cde3d8}.wrap{max-width:1250px;margin:auto;padding:26px 22px 60px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);margin-bottom:22px}.filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.field label{display:block;font-size:12px;font-weight:750;margin-bottom:5px;color:var(--muted)}input,select{width:100%;background:#f9fbf8;border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:10px}input[type=checkbox]{width:auto;accent-color:var(--accent)}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:17px}.chips button{font-size:13px;padding:7px 12px;border-radius:50px}.resultbar{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:20px 0 12px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}.art{height:105px;position:relative;overflow:hidden;padding:16px;display:flex;align-items:flex-start;background:#dbe9d8}.art svg{position:absolute;inset:0;width:100%;height:100%}.art span{position:relative;z-index:1;background:#ffffffdc;border-radius:20px;padding:5px 10px;font-size:11px;font-weight:800}.cardbody{padding:16px;flex:1}.zh{color:var(--muted);font-size:14px;margin-bottom:9px}.tag{font-size:11px;display:inline-block;border:1px solid var(--line);border-radius:30px;padding:3px 8px;margin:0 4px 4px 0;background:#f7faf6}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:13px 0}.metrics div{padding:8px;background:#f1f5ef;border-radius:8px;font-size:12px}.metrics strong{display:block;font-size:15px;line-height:1.25}.muted{color:var(--muted);font-size:13px}.card p{font-size:14px;margin:8px 0}.actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:14px}.actions a,.actions button{font-size:12px}.actions a{padding:7px 0}.card details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;font-size:13px}.card summary{cursor:pointer;font-weight:750}.detail{margin:10px 0}.detail b{display:block;font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.035em}.copy{font-size:11px;padding:5px 9px} .notice{background:#fff8e9;border:1px solid #ead8b5;border-radius:12px;padding:13px 16px;margin:15px 0;color:#654d24;font-size:13px}.sectionhead{margin-bottom:18px}.sectionhead p{color:var(--muted);margin:5px 0}.view[hidden]{display:none!important}.walks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.walk{background:white;border:1px solid var(--line);border-radius:16px;padding:19px}.walktop{display:flex;justify-content:space-between;gap:12px}.steps{border-left:2px solid #a0c2ab;padding-left:15px;margin:15px 0}.stop{position:relative;margin:0 0 11px;font-size:14px}.stop:before{content:'';position:absolute;left:-21px;top:7px;background:var(--accent);width:10px;height:10px;border-radius:50%;border:2px solid white}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:white}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#e9f1e9;white-space:nowrap}tr:last-child td{border-bottom:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.checklist label{display:flex;gap:9px;align-items:flex-start;margin:9px 0}.checklist input{margin-top:5px}.links{display:flex;gap:10px;flex-wrap:wrap}.links a{padding:9px 12px;background:#edf4ed;border-radius:9px;font-weight:650;font-size:13px}.routebtn{display:inline-block;padding:8px 10px;background:#ecf4ec;border-radius:8px;text-decoration:none;font-size:13px}.saved-row{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;gap:10px}.footer{background:#e7ece3;color:#435d52;padding:20px;font-size:12px;text-align:center}.empty{padding:45px 15px;text-align:center;color:var(--muted)}.source-list a{display:block;margin:7px 0}textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;resize:vertical}.tiny{font-size:11px}.pill{background:#e9f2e8;padding:5px 10px;border-radius:30px;font-size:12px;font-weight:750;white-space:nowrap}.budgetgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.budgetgrid div{background:#f2f6ee;border-radius:12px;padding:13px}.budgetgrid strong{display:block;font-size:21px}.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);padding:10px 16px;background:#143b32;color:white;border-radius:10px;z-index:9;box-shadow:var(--shadow)}@media(max-width:920px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.topin{padding:10px 14px;gap:5px}.topin nav{width:100%}.hero-inner{padding:34px 18px}.hero svg{width:100%;opacity:.4}.wrap{padding:18px 12px 35px}.grid,.walks,.two{grid-template-columns:1fr}.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.field.search{grid-column:1/-1}.panel{padding:14px}.stats{gap:17px}.stats b{font-size:22px}.budgetgrid{grid-template-columns:1fr}.top{position:static}.art{height:90px}}@media print{.top,.hero svg,.filters,.chips,.actions,.copy,.routebtn,button,.footer{display:none!important}.view[hidden]{display:none!important}.grid{grid-template-columns:1fr 1fr}.card,.panel,.walk{break-inside:avoid;box-shadow:none}.hero{background:white;color:black}.hero p,.eyebrow,.stats span{color:black}}
+</style></head><body><header class="top"><div class="topin"><div class="brand">SHENZHEN EXPLORER <small>深圳 · 山海与城市</small></div><nav aria-label="Sections"><button data-view="explore" class="active">Explore</button><button data-view="walk">City walks</button><button data-view="evening">Evening</button><button data-view="compare">Compare</button><button data-view="planner">Trip planner <span id="savedcount"></span></button><button data-view="guide">Travel guide</button></nav></div></header><section class="hero"><svg viewBox="0 0 800 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="625" cy="85" r="49" fill="#e9cfa1"/><path d="M0 270 135 150 203 204 325 70 455 202 520 135 745 267 800 220V330H0Z" fill="#347866"/><path d="M0 285 150 237 250 267 386 150 535 252 626 213 800 275V330H0Z" fill="#60a28a"/><path d="M0 292Q120 255 250 290T500 290T800 277V330H0Z" fill="#91c5b1"/><path d="M400 312Q560 282 800 315" stroke="#d3e9d2" stroke-width="3" fill="none"/><g fill="#285b50"><rect x="690" y="205" width="22" height="70"/><rect x="723" y="177" width="25" height="105"/><rect x="755" y="228" width="17" height="49"/><path d="M735 151 740 177H730Z"/></g></svg><div class="hero-inner"><div class="eyebrow">Weekend field guide · Greater Shenzhen</div><h1>Mountains, sea<br>& city streets.</h1><p>Updated 16 December 2026. Discover Shenzhen’s beaches, hiking trails, heritage districts, family outings and wholesale markets. Plan a day trip or an affordable overnight escape from Futian.</p><div class="stats"><div><b id="total">31</b><span>Destinations</span></div><div><b id="walktotal">21</b><span>City walk routes</span></div><div><b>¥500</b><span>Default room budget</span></div></div></div></section><main class="wrap">
+<section class="view" id="explore"><div class="sectionhead"><h2>Find your next outing</h2><p>Filter by experience, new picks, accommodation, transit and hiking difficulty. Chinese names are ready for Amap and DiDi.</p></div><div class="panel"><div id="chips" class="chips"></div><div class="filters"><div class="field search"><label for="search">Search English or Chinese</label><input id="search" placeholder="Waterfall, 东门, toys…"></div><div class="field"><label for="stay">Stay type</label><select id="stay"><option value="">Any / day trip</option><option>Day trip</option><option>Hotel</option><option>Homestay</option><option>Apartment</option><option>Camping</option></select></div><div class="field"><label for="budget">Room budget / night</label><select id="budget"><option value="0">Any price</option><option value="200">≤ ¥200</option><option value="300">≤ ¥300</option><option value="400">≤ ¥400</option><option value="500" selected>≤ ¥500</option><option value="800">≤ ¥800</option></select></div><div class="field"><label for="convenience">Travel convenience</label><select id="convenience"><option value="0">Any</option><option value="5">Excellent (5/5)</option><option value="4">Good (4+)</option><option value="3">Moderate or better</option></select></div><div class="field"><label for="priority">Recommendation</label><select id="priority"><option value="">All</option><option>Top pick</option><option>Recommended</option><option>Optional</option><option>Check before visit</option><option>Evening guide</option></select></div><div class="field"><label for="difficulty">Walking difficulty</label><select id="difficulty"><option value="">Any</option><option>Easy</option><option>Easy–moderate</option><option>Moderate</option><option>Moderate–hard</option><option>Hard</option></select></div></div><div class="notice">Room budget checks the lower end of estimated ranges, not confirmed offers. Destinations with no room estimate remain visible; check live prices. Day trip selects convenient outings and classic day hikes; selecting Hotel or Homestay shows destinations with that stay option. Ratings are planning estimates, not hotel reviews or passport guarantees.</div></div><div class="resultbar"><strong id="count"></strong><div class="links"><label class="muted" for="sort">Sort:</label><select id="sort" style="width:auto"><option value="recommended">Guide order</option><option value="new">Reviewed picks first</option><option value="con">Convenience</option><option value="price">Lowest estimated stay</option><option value="time">Shortest estimated trip</option><option value="name">Name A–Z</option></select><button id="reset">Reset</button></div></div><div class="grid" id="cards"></div></section>
+<section class="view" id="walk" hidden><div class="sectionhead"><h2>City walks 城市漫步</h2><p>Suggested self-guided routes, with bilingual stops and metro access. Times include leisurely sightseeing; verify opening hours and walking conditions.</p></div><div class="walks" id="walkcards"></div><p><a href="https://www.sz.gov.cn/en_szgov/news/latest/content/post_11574970.html" target="_blank" rel="noopener">Official Shenzhen City Walk routes</a> — broader themed routes often require public transit between areas.</p></section>
+<section class="view" id="evening" hidden><div class="sectionhead"><h2>Evening outings 夜游</h2><p>Shopping, waterfront walks, architecture and seasonal displays. Suggested windows are not opening hours; confirm event dates and last metro service.</p></div><div class="panel"><p><strong>Top new evening picks:</strong> 万象前海 (Qianhai MixC), K11 ECOAST (Taiziwan), 观澜古墟 (Guanlan) and 鹭湖艺术中心 (performances by booking). Wholesale markets are best visited during the day.</p><button id="eveningfilter" class="primary">Browse evening destinations</button></div><div class="grid" id="eveningcards" style="margin-top:16px"></div></section><section class="view" id="compare" hidden><div class="sectionhead"><h2>Compare destinations</h2><p>Compare selected places, or all destinations if none are selected. Values are estimates and subjective guide ratings.</p></div><div class="actions"><button id="allcompare">Show all</button><button id="clearcompare">Clear selections</button></div><div class="tablewrap" id="comparison" style="margin-top:12px"></div><h3 style="margin-top:25px">Original beach comparison scores /10</h3><div class="tablewrap"><table><thead><tr><th>Destination</th><th>Foreigner ease</th><th>Transport</th><th>Hiking</th><th>Budget stay</th><th>Scenery</th><th>Overall</th></tr></thead><tbody><tr><td>Dameisha</td><td>9.5</td><td>10</td><td>8</td><td>9</td><td>8</td><td>9.2</td></tr><tr><td>Xiaomeisha</td><td>9.2</td><td>10</td><td>6</td><td>7</td><td>8.5</td><td>8.6</td></tr><tr><td>Jiaochangwei</td><td>8</td><td>7</td><td>8</td><td>9.5</td><td>9</td><td>8.5</td></tr><tr><td>Yangmeikeng</td><td>7</td><td>6</td><td>9</td><td>8</td><td>10</td><td>8.2</td></tr><tr><td>Xichong</td><td>7</td><td>5.5</td><td>10</td><td>8</td><td>10</td><td>8.1</td></tr><tr><td>Golden Bay</td><td>8</td><td>6</td><td>6</td><td>6</td><td>8.5</td><td>7.3</td></tr></tbody></table></div><h3 style="margin-top:25px">Original hiking comparison /5</h3><div class="tablewrap"><table><thead><tr><th>Destination</th><th>Transport</th><th>Stay</th><th>Scenery</th><th>Holiday</th></tr></thead><tbody><tr><td>Shekou/Nanshan</td><td>5</td><td>5</td><td>3</td><td>4</td></tr><tr><td>Wutong</td><td>4</td><td>4</td><td>5</td><td>4</td></tr><tr><td>Maluan</td><td>3</td><td>4</td><td>5</td><td>5</td></tr><tr><td>Qiniang/Jiaochangwei</td><td>3</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Yangtai</td><td>5</td><td>3</td><td>4</td><td>3</td></tr><tr><td>Dongchong/Xichong</td><td>2</td><td>4</td><td>5</td><td>5</td></tr><tr><td>Tanglang</td><td>5</td><td>3</td><td>4</td><td>2</td></tr></tbody></table></div></section>
+<section class="view" id="planner" hidden><div class="sectionhead"><h2>Your weekend planner</h2><p>Save places from Explore, add dates and estimate expenses. Selections stay on this device if browser storage is available.</p></div><div class="two"><div class="panel"><h3>Saved destinations</h3><div id="saved"></div><button id="exportplan" style="margin-top:15px">Download itinerary (.md)</button></div><div class="panel"><h3>Budget calculator</h3><div class="filters" style="grid-template-columns:1fr 1fr"><div class="field"><label for="date">Departure</label><input type="date" id="date"></div><div class="field"><label for="nights">Nights</label><input type="number" id="nights" min="0" max="30" value="1"></div><div class="field"><label for="room">Room per night (¥)</label><input type="number" id="room" min="0" value="350"></div><div class="field"><label for="rooms">Rooms</label><input type="number" id="rooms" min="1" value="1"></div><div class="field"><label for="people">Travelers</label><input type="number" id="people" min="1" value="1"></div><div class="field"><label for="daily">Meals & local travel / person/day (¥)</label><input type="number" id="daily" min="0" value="130"></div><div class="field"><label for="extra">Tickets, guides & other (¥ total)</label><input type="number" id="extra" min="0" value="0"></div></div><div class="budgetgrid" style="margin-top:15px"><div>Room total<strong id="roomtotal"></strong></div><div>Other costs<strong id="othertotal"></strong></div><div>Trip total<strong id="totalcost"></strong></div></div><p id="budgetwarning" class="muted"></p></div></div><div class="panel"><h3>Ready-made weekend ideas</h3><div class="two"><div><h4>Dameisha + Maluan · ¥450–700 solo</h4><p>Day 1: metro to Dameisha, sea-view stay, beach, boardwalk and dinner. Day 2: DiDi to Biling waterfalls, lunch, return via Jinlong.</p><h4>Jiaochangwei + Dapeng Fortress · ¥400–750 solo</h4><p>Day 1: village homestay, beach and cafés. Day 2: fortress, Dongshan Temple, Yangmeikeng if time permits.</p><h4>Xichong adventure · ¥400–750 solo</h4><p>Day 1: beach and stargazing. Day 2: observatory and guided coastal hike or shorter permitted trail.</p></div><div><h4>Six hiking weekends</h4><ol><li>Maluan: waterfalls and country homestay</li><li>Wutong: village and summit</li><li>Shekou/Nanshan: hiking and waterfront</li><li>Qiniang/Jiaochangwei: mountain, beach, heritage</li><li>Yangtai: forests and reservoirs</li><li>Xichong: coastal holiday and stars</li></ol><h4>Four beach weekends</h4><p>Dameisha + Maluan; Jiaochangwei; Yangmeikeng + Judiaosha; Xichong.</p></div></div><p class="muted">Solo estimates assume one night, food and mainly public transit; paid activities and guides extra.</p></div></section>
+<section class="view" id="guide" hidden><div class="sectionhead"><h2>Practical travel guide</h2><p>Accommodation, transport, food, seasons and useful official information.</p></div><div class="notice"><strong>Metro update:</strong> Line 8 Phase III opened on 28 December 2025 and now serves Xichong 溪涌. This is not Xichong surfing beach 西涌. Further road transfers are needed for many Dapeng destinations. <a href="https://www.sz.gov.cn/en_szgov/news/notices/content/post_12574766.html" target="_blank" rel="noopener">Official announcement</a>.</div><div class="two"><div class="panel"><h3>Book your stay</h3><p>English booking interface: Trip.com and Booking.com. Tujia 途家 for Airbnb-style apartments and 民宿; Ctrip 携程 and Meituan 美团 for domestic inventory. Confirm final price, taxes/fees, private bathroom, kitchen, actual sea view and cancellation.</p><div class="links"><a href="https://us.trip.com/hotels/list?city=30" target="_blank" rel="noopener">Trip.com Shenzhen</a><a href="https://www.tujia.com/" target="_blank" rel="noopener">Tujia 途家</a><a href="https://www.booking.com/" target="_blank" rel="noopener">Booking.com</a><a href="https://www.ctrip.com/" target="_blank" rel="noopener">Ctrip</a><a href="https://www.meituan.com/" target="_blank" rel="noopener">Meituan</a></div><h4>Indicative accommodation ranges (¥/night)</h4><div class="tablewrap"><table><tbody><tr><td>Business hotel</td><td>120–250</td></tr><tr><td>Countryside homestay</td><td>150–300</td></tr><tr><td>Boutique mountain guesthouse</td><td>250–450</td></tr><tr><td>Beachside homestay</td><td>250–500</td></tr><tr><td>Serviced apartment</td><td>200–450</td></tr><tr><td>Premium sea view</td><td>400–800+</td></tr></tbody></table></div><p>Additional candidate from earlier guide: 巡隐·Wildness Luxury — confirm location and price. <a href="https://us.trip.com/hotels/shenzhen-hotel-detail-123687989/xserendy-resort/" target="_blank" rel="noopener">X.SERENDY Resort</a> · <a href="https://us.trip.com/hotels/shenzhen-hotel-detail-78888143/maan-coco-flagship-seaview-hotel/" target="_blank" rel="noopener">Maan Coco</a> · <a href="https://us.trip.com/hotels/shenzhen-hotel-detail-5404640/hisoar-hotel/?allianceId=8006699&amp;sid=326356297" target="_blank" rel="noopener">Hisoar Hotel (Shekou, Trip.com result)</a>.</p></div><div class="panel"><h3>Foreigner-friendly booking</h3><p>International chains are generally easier for passport registration and English service. Confirm each property's ability to handle foreign guest registration. Hotels should not reject guests solely for foreign nationality; independent rentals may need additional registration arrangements.</p><textarea readonly id="host">您好！我持外国护照，想预订贵酒店／民宿。请问可以接待外籍客人，并协助办理境外人员住宿登记吗？另外，房间是否有独立卫生间、厨房和海景阳台？离海滩或徒步路线步行多久？打车方便吗？房价是否包含所有费用？谢谢！</textarea><button data-copy-id="host">Copy Chinese message</button><p><strong>Halal dining:</strong> search 清真餐厅, 新疆餐厅 or 兰州牛肉面. Verify halal preparation; regional cuisine and seafood are not automatically halal. Kitchen access is helpful in remote areas.</p><div class="checklist" id="checks"></div></div></div><div class="two"><div class="panel"><h3>Best season</h3><div class="tablewrap"><table><thead><tr><th>Period</th><th>Hiking</th><th>Beach leisure</th><th>Swimming</th></tr></thead><tbody><tr><td>Jan–Feb</td><td>Excellent</td><td>Cool</td><td>Not ideal</td></tr><tr><td>Mar–Apr</td><td>Excellent</td><td>Good</td><td>Cool</td></tr><tr><td>May–Jun</td><td>Good</td><td>Very good</td><td>Good</td></tr><tr><td>Jul–Aug</td><td>Hot/humid</td><td>Hot</td><td>When permitted</td></tr><tr><td>Sep–Oct</td><td>Very good</td><td>Excellent</td><td>Very good</td></tr><tr><td>Nov–Dec</td><td>Excellent</td><td>Very good</td><td>Cool</td></tr></tbody></table></div><p>November–March generally suits cooler hiking; December is better for hiking, cycling and photography than swimming.</p><h3>Kunpeng Trail 鲲鹏径</h3><p>About 200 km, 20 sections, mountains, forests, reservoirs and coastline. Markers reported around every 500 m. <a href="https://kunpengtrail.com/" target="_blank" rel="noopener">English trail guide</a> · <a href="https://www.dpxq.gov.cn/english/service/cultural/content/post_12290406.html" target="_blank" rel="noopener">Dapeng government trail information</a>.</p><p>Wear suitable shoes, carry water, check weather, tides, daylight, permitted access and return transport. For difficult coastal or summit routes, use experienced companions or guides.</p></div><div class="panel"><h3>Navigation & trusted information</h3><p>Open Amap links on each card, or copy Chinese names into 高德地图 or 滴滴. English addresses are translations; search exact Chinese POIs and check the gate. Travel time estimates are from Futian, not live routing. Metro Line 2/8 from Civic Center 市民中心 is useful for the eastern coast.</p><div class="source-list"><a href="https://www.sz.gov.cn/en_szgov/travel/guide/" target="_blank" rel="noopener">Shenzhen Government tourism guide</a><a href="https://www.dpxq.gov.cn/english/travel/naturalattractions/index.html" target="_blank" rel="noopener">Dapeng official natural attractions</a><a href="https://www.sz.gov.cn/en_szgov/life/transport/metro/content/post_12583635.html" target="_blank" rel="noopener">Official Metro line and station guide</a><a href="https://www.sz.gov.cn/en_szgov/news/latest/content/post_11574970.html" target="_blank" rel="noopener">Official City Walk routes</a><a href="https://www.eyeshenzhen.com/" target="_blank" rel="noopener">EyeShenzhen English city information</a><a href="https://www.amap.com/" target="_blank" rel="noopener">Amap 高德地图</a><a href="https://sz.guangzhoubase.com/en/markets/" target="_blank" rel="noopener">Wholesale market directory (third party)</a><a href="https://www.sz.gov.cn/en_szgov/travel/areas/content/post_10684425.html" target="_blank" rel="noopener">Official Nanshan shopping guide</a><a href="https://www.lg.gov.cn/english/travel/attractions/content/post_12011955.html" target="_blank" rel="noopener">Longgang City Walk information</a><a href="https://m.bendibao.com/wangdian/dian/5904470.shtm" target="_blank" rel="noopener">Futian produce market listing (third party)</a></div></div></div><div class="panel"><h3>Source documents & limitations</h3><p>Consolidated from all three files in your Shenzhen folder, with additional market categories and suggested city walks. The original files remain authoritative for their original details.</p><div class="source-list"><a href="https://drive.google.com/file/d/1TKdGkLOEpQDyGyLrD01_Y-Fp7FREHwSg/view" target="_blank" rel="noopener">Shenzhen Beach and Nature attractions.md</a><a href="https://drive.google.com/file/d/1fPsFHTojfCYHxylKU2j8mVnqUPTatfCI/view" target="_blank" rel="noopener">Shenzhen_Hiking_Guide.md</a><a href="https://docs.google.com/document/d/1uX8jVGq5qaNLQ7vm8KWBHzCU8HYTBqZfmGocOaadcEE/edit" target="_blank" rel="noopener">Shenzhen Places.md</a></div><p class="muted">Updated 29 November 2026. The city guide title says eight places but lists ten, all included. Some source addresses conflict with other listings; these are flagged. Hotels and rates are indicative, not guaranteed; no live booking API, ticket availability, live travel times or passport confirmation is embedded. Destination artwork is illustrative, not photography. External links require internet; Amap navigation uses place-name searches, not confirmed routing. No bookings made.</p></div></section></main><div class="footer">Shenzhen Explorer · Personal travel reference · 29 November 2026 · <a href="https://drive.google.com/drive/folders/1aob_k8frMhmf5gbESefSrjA8sz0Rddww" target="_blank" rel="noopener">Source folder</a></div><div id="toast" class="toast" hidden></div>
+<script>
+const DATA={
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Dameisha",
+      "zh": "大梅沙",
+      "area": "Yantian 盐田",
+      "tags": [
+        "Beach",
+        "Leisure",
+        "Family",
+        "Hiking"
+      ],
+      "time": "50-70",
+      "con": 5.0,
+      "price": "250-500",
+      "stay": [
+        "Hotel",
+        "Apartment",
+        "Homestay"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 2/8 Dameisha 大梅沙站; walk to beach. Approx ¥7–10.",
+      "address": "盐田区大梅沙海滨公园 / Dameisha Seaside Park",
+      "highlights": "Free public beach; Yantian Coastal Boardwalk 盐田海滨栈道; Yunhai Park 云海公园; Enshang Wetland Park 恩上湿地公园; outlet shopping; Yantian Seafood Street 盐田海鲜街; swimming when allowed; Maluan waterfall day trip.",
+      "accommodation": "Hampton by Hilton Shenzhen Dameisha 深圳大梅沙希尔顿欢朋酒店 ¥350–500; X.SERENDY Resort ¥400–500; sea-view apartments 大梅沙海景公寓 ¥250–450.",
+      "notes": "2–3 days; best overall beach base. Original foreigner convenience 5/5; overall planning score 9.2/10."
+    },
+    {
+      "id": 2,
+      "name": "Xiaomeisha",
+      "zh": "小梅沙",
+      "area": "Yantian 盐田",
+      "tags": [
+        "Beach",
+        "Family",
+        "Leisure"
+      ],
+      "time": "55-75",
+      "con": 5.0,
+      "price": "300-600",
+      "stay": [
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 2/8 Xiaomeisha 小梅沙站; one stop after Dameisha. Approx ¥8–11.",
+      "address": "盐田区小梅沙 / Xiaomeisha resort",
+      "highlights": "Beach; Xiaomeisha Sea World 小梅沙海洋世界 aquarium; supervised water activities; cafés.",
+      "accommodation": "Budget resort hotels ¥250–450; beach hotels ¥350–600; MGM Shenzhen generally ¥1,000+; stay in Dameisha if necessary.",
+      "notes": "1–2 days; earlier beach admission estimate ¥45–50; verify current fees. Original overall 8.6/10."
+    },
+    {
+      "id": 3,
+      "name": "Jiaochangwei",
+      "zh": "较场尾",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Beach",
+        "Heritage",
+        "Leisure",
+        "Family",
+        "Hiking"
+      ],
+      "time": "90-120",
+      "con": 3.5,
+      "price": "200-500",
+      "stay": [
+        "Homestay",
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Easy",
+      "transport": "E11 express bus then local bus/DiDi; alternatively Line 8 溪涌 then road transfer. Earlier mixed transit estimate ¥25–50.",
+      "address": "大鹏新区较场尾 / Jiaochangwei seaside village",
+      "highlights": "Dapeng Fortress 大鹏所城; Dongshan Temple 东山寺; national geopark; village walks, cafés and sunsets; base for Yangmeikeng and Xichong.",
+      "accommodation": "Maan Coco Flagship Seaview Hotel 慢可可海景酒店 earlier ¥444; 南开·花园度假民宿 ¥200–400; boutique homestays ¥300–500.",
+      "notes": "2–3 days; original foreigner convenience 4/5 and overall 8.5/10."
+    },
+    {
+      "id": 4,
+      "name": "Yangmeikeng & Judiaosha",
+      "zh": "杨梅坑、桔钓沙",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Beach",
+        "Hiking",
+        "Leisure",
+        "Family",
+        "Cycling",
+        "New picks"
+      ],
+      "time": "100-150",
+      "con": 3.0,
+      "price": "180-500",
+      "stay": [
+        "Homestay",
+        "Apartment",
+        "Hotel"
+      ],
+      "difficulty": "Easy–moderate",
+      "transport": "Line 8 Xichong 溪涌 then road transfer, or E11/E26 to Xinda 新大总站 and M274 桔钓沙站 (check live routes). For Luzui use Yangmeikeng 杨梅坑 and official shuttle/walking route if available.",
+      "address": "大鹏新区新东路28号桔钓沙 / Judiaosha, 28 Xindong Road; 鹿嘴山庄（南澳杨梅坑风景区）/ Luzui Mountain Villa, Yangmeikeng",
+      "highlights": "Coastal cycling on permitted paths; Luzui Mountain Villa 鹿嘴山庄 cliffs; Judiaosha beach; Qiniang summit option. Clear-water “glass sea” is a weather-dependent appearance; beach access near Judiaosha Laihua Resort Hotel 桔钓沙莱华度假酒店. Luzui Mountain Villa 鹿嘴山庄 is a linked cliff-view destination, not the beach itself.",
+      "accommodation": "Local homestays ¥180–350; boutique sea-view ¥300–500; apartments ¥250–450; luxury resorts ¥1,000+. Jiaochangwei is an alternative base.",
+      "notes": "2–3 day coastal weekend. Check road-access reservations, resort/public beach entrance, wind and lifeguarded swim status. Avoid cliff edges. Search 桔钓沙玻璃海 and 鹿嘴山庄 separately in Amap. Updated from Dec 2026 user list.",
+      "priority": "Top pick",
+      "nav": "桔钓沙",
+      "sources": [
+        "https://travelnews.qunar.com/qa_strategy/shenzhen-judiaosha-one-day-travel-guide",
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ],
+      "extraNav": [
+        [
+          "鹿嘴山庄 Luzui Mountain Villa",
+          "鹿嘴山庄"
+        ],
+        [
+          "杨梅坑 Yangmeikeng",
+          "杨梅坑"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Xichong Beach",
+      "zh": "西涌海滩",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Beach",
+        "Hiking",
+        "Leisure",
+        "Family",
+        "Adventure"
+      ],
+      "time": "120-150",
+      "con": 3.0,
+      "price": "150-450",
+      "stay": [
+        "Homestay",
+        "Hotel",
+        "Camping"
+      ],
+      "difficulty": "Easy–hard",
+      "transport": "E11 + local bus/DiDi; Line 8 溪涌 is not 西涌 beach. Earlier mixed transit ¥30–60.",
+      "address": "大鹏新区南澳街道西涌 / Xichong beach, Nan’ao",
+      "highlights": "Beach walk 1–2h; surfing 1–2h; observatory 深圳市天文台 1–2h (reserve if required); stargazing 1–2h; designated camping; sunrise 1h.",
+      "accommodation": "深圳云悠悠客栈 ¥150–300; 半夏度假酒店 ¥250–450; 无界海繁星露营酒店 glamping may exceed ¥500.",
+      "notes": "2 days; original overall 8.1/10; coastal crossing is not suitable for novice solo hikers."
+    },
+    {
+      "id": 6,
+      "name": "Golden Bay",
+      "zh": "金沙湾",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Beach",
+        "Leisure",
+        "Family"
+      ],
+      "time": "90-120",
+      "con": 3.0,
+      "price": "400-1000",
+      "stay": [
+        "Hotel",
+        "Homestay"
+      ],
+      "difficulty": "Easy",
+      "transport": "E11 + DiDi or Line 8 溪涌 + road transfer. Earlier mixed transit ¥25–50.",
+      "address": "大鹏新区金沙湾 / Golden Bay, Dapeng",
+      "highlights": "Quiet beach, resort relaxation, swimming when permitted, photography, Dapeng Fortress.",
+      "accommodation": "Marriott Golden Bay usually over ¥500; consider weekday deals or nearby Dapeng homestays ¥200–450.",
+      "notes": "Original overall 7.3/10; upper resort rates can exceed ¥1,000."
+    },
+    {
+      "id": 7,
+      "name": "Maluan Mountain",
+      "zh": "马峦山",
+      "area": "Pingshan 坪山",
+      "tags": [
+        "Hiking",
+        "Waterfall",
+        "Family",
+        "Leisure",
+        "New picks"
+      ],
+      "time": "60-90",
+      "con": 3.0,
+      "price": "180-450",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Easy–moderate",
+      "transport": "Line 14 Jinlong 锦龙站 then DiDi/local bus to Biling entrance 碧岭入口.",
+      "address": "马峦山郊野公园碧岭入口 / Biling entrance, Maluan Country Park",
+      "highlights": "Biling waterfall trail 1.5–2.5h (earlier 3.05 km, allow 2–3h plus return); forest 3–4h; Kunpeng section 13 ~10.5km 4–5h; Hakka villages, reservoirs, birdwatching. Biling waterfall group 碧岭瀑布群步道: named cascades include 银河瀑、千尺瀑、紫烟瀑、飞流瀑、九天瀑 (user route lead; follow current signed trail).",
+      "accommodation": "Pingshan 坪山, Biling 碧岭, Jingui Village 金龟村 country guesthouses; Dameisha alternative.",
+      "notes": "Allow 2–3 hours including stops and return, more for longer hikes. Free public park; major holidays may require trail/parking reservations (i深圳/official park notice). Official entrance name changed in Oct 2026: 马峦山郊野公园碧岭入口. Water flow seasonal; avoid during/after heavy rain or closures until safe. Updated from Dec 2026 user list.",
+      "priority": "Top pick",
+      "nav": "马峦山郊野公园碧岭入口",
+      "sources": [
+        "https://www.szpsq.gov.cn/zwgk/tzgg/content/post_13027742.html",
+        "https://www.szpsq.gov.cn/gzcy/hygq/content/post_11416988.html"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Wutong Mountain",
+      "zh": "梧桐山",
+      "area": "Luohu / Yantian 罗湖、盐田",
+      "tags": [
+        "Hiking",
+        "Leisure"
+      ],
+      "time": "45-75",
+      "con": 4.0,
+      "price": "200-450",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Moderate–hard",
+      "transport": "Line 8 Wutong Mountain South 梧桐山南站 for southern trails; bus 211 toward Wutong village for northern approach.",
+      "address": "梧桐山风景区 / Wutong Mountain Scenic Area",
+      "highlights": "~944m; lower forest 1–2h, Lesser Wutong 2–3h, Greater Wutong 4–6h; Fairy Lake Botanical Garden 仙湖植物园; cafés and village exploration.",
+      "accommodation": "Wutong Art Village 梧桐山艺术小镇, Liantang 莲塘 or Shatoujiao 沙头角.",
+      "notes": "Very good overnight; hiking scores 4/4/5/4."
+    },
+    {
+      "id": 9,
+      "name": "Qiniang Mountain",
+      "zh": "七娘山",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Hiking",
+        "Adventure",
+        "Beach",
+        "Family"
+      ],
+      "time": "90-150",
+      "con": 3.0,
+      "price": "200-500",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Hard",
+      "transport": "Line 8 to 溪涌 then DiDi, or express bus + Dapeng transfer.",
+      "address": "大鹏半岛国家地质公园 / Dapeng Peninsula National Geopark",
+      "highlights": "~869m; geopark walk 1–2h, lower trails 2–3h, summit 5–7h; geological museum; fortress, beach walks.",
+      "accommodation": "Jiaochangwei 较场尾, Xinda 新大, Nan’ao 南澳.",
+      "notes": "2–3 days; summit strenuous, family tag refers to lower geopark. Scores 3/5/5/5."
+    },
+    {
+      "id": 10,
+      "name": "Yangtai Mountain",
+      "zh": "阳台山",
+      "area": "Longhua / Bao’an 龙华、宝安",
+      "tags": [
+        "Hiking",
+        "Leisure",
+        "Waterfall",
+        "Family",
+        "New picks"
+      ],
+      "time": "40-60",
+      "con": 5.0,
+      "price": "150-350",
+      "stay": [
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Moderate",
+      "transport": "Line 6 Yangtaishan East 阳台山东站, Exit A per user route; walk toward 胜利大营救广场 / 大浪入口 (check exit sign). Alternate Shiyan entrance 石岩入口: 宝安区石岩街道龙腾路龙眼山村, road transfer.",
+      "address": "阳台山森林公园 / Yangtai Mountain Forest Park",
+      "highlights": "~587m; Lengshuikeng leisure walk ~2h; forest/lakes 3–4h; longer 12km loop 4–5h; bamboo, reservoirs, glass walkway (check access). User-suggested stream walk: 大浪主入口 → 羊台叠翠 → 赖屋山水库方向, ~2–3h return; the exact waterfall location/flow is not independently verified.",
+      "accommodation": "Dalang 大浪, Shiyan 石岩, Longhua 龙华 business hotels or serviced apartments.",
+      "notes": "Use public marked paths only, follow reservoir protection signs; avoid streams, waterfalls and slippery rocks in wet conditions. Officially 阳台山, formerly 羊台山; spans Longhua, Bao’an and Nanshan. Updated from Dec 2026 user list.",
+      "priority": "Top pick",
+      "nav": "阳台山森林公园大浪入口",
+      "sources": [
+        "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+        "https://www.szlhq.gov.cn/zjlh/wzlh/yzlh/content/post_11531841.html"
+      ],
+      "extraNav": [
+        [
+          "石岩入口 Shiyan entrance",
+          "阳台山森林公园石岩入口"
+        ],
+        [
+          "胜利大营救广场 Dalang entrance",
+          "胜利大营救广场"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Dongchong–Xichong coastal trail",
+      "zh": "东西涌穿越",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Hiking",
+        "Adventure",
+        "Beach"
+      ],
+      "time": "100-150",
+      "con": 2.0,
+      "price": "180-450",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Moderate–hard",
+      "transport": "E11 express bus then local bus/DiDi to Dongchong 东涌; arrange return from Xichong 西涌.",
+      "address": "东涌海滩 / Dongchong beach trail approach",
+      "highlights": "~6km rocky coastal crossing, allow 4–6h; scrambling, beaches, surf and observatory; sunrise/stargazing.",
+      "accommodation": "Dongchong 东涌 or Xichong 西涌 village guesthouses.",
+      "notes": "Avoid novice solo trips; check tides, weather, access and reservations. Scores 2/4/5/5."
+    },
+    {
+      "id": 12,
+      "name": "Tanglang Mountain",
+      "zh": "塘朗山",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Hiking",
+        "Leisure"
+      ],
+      "time": "25-40",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy–moderate",
+      "transport": "Line 7 Taoyuancun 桃源村站 then walk to Longzhu Gate 龙珠门.",
+      "address": "塘朗山郊野公园龙珠门 / Longzhu gate",
+      "highlights": "~430m; 2–3h forest trails, skyline and optional longer route toward Meilin Mountain.",
+      "accommodation": "Day trip from Futian; no overnight needed.",
+      "notes": "Scores 5/3/4/2."
+    },
+    {
+      "id": 13,
+      "name": "Nanshan Mountain",
+      "zh": "大南山",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Hiking",
+        "Leisure",
+        "City walk"
+      ],
+      "time": "35-50",
+      "con": 5.0,
+      "price": "250-500",
+      "stay": [
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Moderate",
+      "transport": "Line 2/12 Sea World 海上世界站 then walk/short DiDi to trailhead.",
+      "address": "大南山公园 / Nanshan Mountain Park, Shekou",
+      "highlights": "1.5–3h hike; waterfront, international restaurants, cafés, shopping, exhibitions.",
+      "accommodation": "Shekou 蛇口 or Sea World 海上世界 hotels and apartments.",
+      "notes": "Convenient for international visitors; scores 5/5/3/4."
+    },
+    {
+      "id": 14,
+      "name": "Nantou Ancient City",
+      "zh": "南头古城",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Heritage",
+        "City walk",
+        "Leisure",
+        "Family",
+        "Shopping",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 12 Nantou Ancient City 南头古城站 or Zhongshan Park 中山公园站.",
+      "address": "南山区深南大道3109号 / 3109 Shennan Avenue (source guide); search 南头古城",
+      "highlights": "Historic gates, lanes, creative shops, heritage and Shenzhen–Hong Kong culture.",
+      "accommodation": "Day trip; nearby Nanshan hotels if desired.",
+      "notes": "Original city guide; address/entry may vary by gate."
+    },
+    {
+      "id": 15,
+      "name": "Dongmen Old Street",
+      "zh": "东门老街",
+      "area": "Luohu 罗湖",
+      "tags": [
+        "Shopping",
+        "Wholesale",
+        "Heritage",
+        "City walk",
+        "Leisure",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 1/3 Laojie 老街站; follow Dongmen pedestrian street signs.",
+      "address": "罗湖区东门街道 / Dongmen Subdistrict, Luohu",
+      "highlights": "Traditional commercial district, clothing, street food, shops, Sun Plaza 太阳广场; Baohua Baima Costume City 宝华白马服装城; fabrics and trims.",
+      "accommodation": "Day trip; Luohu hotels nearby.",
+      "notes": "Ask retail price 单买价 or wholesale price 批发价."
+    },
+    {
+      "id": 16,
+      "name": "Shenzhen Bay Park",
+      "zh": "深圳湾公园",
+      "area": "Nanshan 南山",
+      "tags": [
+        "City walk",
+        "Leisure",
+        "Family",
+        "Cycling",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 9 Shenzhen Bay Park 深圳湾公园站.",
+      "address": "南山区滨海大道 / Binhai Avenue, Nanshan",
+      "highlights": "Long waterfront corridor (source guide ~20km); birds, Hong Kong views, cycling where allowed, jogging and sunset.",
+      "accommodation": "Day trip.",
+      "notes": "Choose a short section; observe cycling rules."
+    },
+    {
+      "id": 17,
+      "name": "OCT Harbour",
+      "zh": "欢乐海岸",
+      "area": "Nanshan 南山",
+      "tags": [
+        "City walk",
+        "Leisure",
+        "Family",
+        "Shopping",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 9 Shenzhen Bay Park 深圳湾公园站 or nearby metro + walk.",
+      "address": "南山区滨海大道2008号 / 2008 Binhai Avenue",
+      "highlights": "Waterfront architecture, restaurants, shops and evening water show (check schedule).",
+      "accommodation": "Day trip.",
+      "notes": "Good evening outing."
+    },
+    {
+      "id": 18,
+      "name": "Sea World",
+      "zh": "海上世界",
+      "area": "Nanshan 南山",
+      "tags": [
+        "City walk",
+        "Leisure",
+        "Family",
+        "Shopping",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "250-500",
+      "stay": [
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 2/12 Sea World 海上世界站.",
+      "address": "南山区蛇口望海路1128号 / 1128 Wanghai Road, Shekou (source guide)",
+      "highlights": "Minghua ship 明华轮, international restaurants, fountains (check show times), waterfront and Sea World Culture and Arts Center.",
+      "accommodation": "Shekou hotels; combine with Nanshan mountain.",
+      "notes": "Easy first city walk for international visitors."
+    },
+    {
+      "id": 19,
+      "name": "MixC World",
+      "zh": "万象天地",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Shopping",
+        "City walk",
+        "Leisure",
+        "Family",
+        "Evening"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 1 Hi-Tech Park 高新园站; follow mall signs.",
+      "address": "南山区深南大道9668号 / 9668 Shennan Avenue",
+      "highlights": "International brands, trendy restaurants, art installations and photo spots.",
+      "accommodation": "Day trip.",
+      "notes": "Not a wholesale market."
+    },
+    {
+      "id": 20,
+      "name": "Longgang Yiwu Small Commodities City",
+      "zh": "深圳义乌小商品批发城（龙岗）",
+      "area": "Longgang 龙岗",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 3.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 3 Nanlian 南联 or Shuanglong 双龙; check gate and last-mile directions in Amap.",
+      "address": "龙岗区龙岗街道鸿基路6号 / 6 Hongji Road (source guide, confirm exact gate)",
+      "highlights": "Small commodities, household goods, gifts, toys, accessories and daily necessities; retail and wholesale.",
+      "accommodation": "Day trip.",
+      "notes": "Search 龙岗义乌小商品批发城 to distinguish from other Yiwu markets."
+    },
+    {
+      "id": 21,
+      "name": "Futian Farm Produce Market",
+      "zh": "福田农产品批发市场",
+      "area": "Futian 福田",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 9 Xiameilin 下梅林站; walk after checking entrance.",
+      "address": "福田区梅林路110号 / 110 Meilin Road (local listing); original guide also lists 梅山街9号.",
+      "highlights": "Fresh produce, seafood, dried goods and groceries.",
+      "accommodation": "Day trip.",
+      "notes": "Use exact POI in Amap; addresses differ by listing/entrance."
+    },
+    {
+      "id": 22,
+      "name": "European Town / Wenbogong",
+      "zh": "欧洲小镇 / 文博宫",
+      "area": "Longgang 龙岗",
+      "tags": [
+        "City walk",
+        "Leisure",
+        "Heritage",
+        "Family"
+      ],
+      "time": "",
+      "con": 3.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 5 Changlong 长龙 or nearby station + DiDi; confirm destination.",
+      "address": "龙岗区布吉街道文博宫 / Wenbogong, Buji (source guide)",
+      "highlights": "European-style architecture and photography, cultural complex.",
+      "accommodation": "Day trip.",
+      "notes": "Source guide labels it European Town; verify correct POI before travel."
+    },
+    {
+      "id": 23,
+      "name": "Dutch Flower Town",
+      "zh": "荷兰花卉小镇",
+      "area": "Nanshan 南山",
+      "tags": [
+        "City walk",
+        "Leisure",
+        "Family",
+        "Shopping"
+      ],
+      "time": "",
+      "con": 4.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 12 Zhongshan Park 中山公园 or Nantou Ancient City 南头古城 + short ride; check route.",
+      "address": "南山区荷兰花卉小镇 / Dutch Flower Town, Nanshan",
+      "highlights": "Flower shops, pet shops, cafés and Dutch-style streets.",
+      "accommodation": "Day trip.",
+      "notes": "Original guide lists OCT Xiangshan Road; search 荷兰花卉小镇 directly rather than relying on that address."
+    },
+    {
+      "id": 24,
+      "name": "Huaqiangbei Electronics District",
+      "zh": "华强北电子商圈",
+      "area": "Futian 福田",
+      "tags": [
+        "Shopping",
+        "Wholesale",
+        "City walk"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 2/7 Huaqiang North 华强北站 or Line 1 Huaqiang Road 华强路站.",
+      "address": "福田区华强北路 / Huaqiang North Road",
+      "highlights": "SEG 赛格电子市场, Huaqiang Electronics World 华强电子世界, Yuanwang 远望数码城; electronics, repair, components and phone accessories.",
+      "accommodation": "Day trip.",
+      "notes": "Compare specifications, warranty, authenticity and minimum quantities."
+    },
+    {
+      "id": 25,
+      "name": "Shuibei Jewellery District",
+      "zh": "水贝珠宝商圈",
+      "area": "Luohu 罗湖",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 3 Shuibei 水贝站 or Line 7 Tianbei 田贝站.",
+      "address": "罗湖区水贝工业区 / Shuibei district",
+      "highlights": "Gold, silver, pearls, jade and gemstones.",
+      "accommodation": "Day trip.",
+      "notes": "Ask for certification, weight, labor charge and return terms."
+    },
+    {
+      "id": 26,
+      "name": "Sungang Toys & Gifts",
+      "zh": "笋岗文具玩具礼品城",
+      "area": "Luohu 罗湖",
+      "tags": [
+        "Shopping",
+        "Wholesale",
+        "Family"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 7 Sungang 笋岗站; use current market POI.",
+      "address": "罗湖区宝安北路2011号附近 / near 2011 Bao’an North Road",
+      "highlights": "Stationery, toys, school supplies, decorations, gifts; nearby Yizhan Center 艺展中心 for home decor.",
+      "accommodation": "Day trip.",
+      "notes": "Market relocated; verify exact entrance."
+    },
+    {
+      "id": 27,
+      "name": "Nanyou Fashion Wholesale",
+      "zh": "南油服装批发市场",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 9/12 Nanyou 南油站.",
+      "address": "南山区南油工业区 / Nanyou industrial area",
+      "highlights": "Boutique womenswear, original design, textiles, clothing; sample and bulk ordering.",
+      "accommodation": "Day trip.",
+      "notes": "Confirm single-item sales and size exchange."
+    },
+    {
+      "id": 28,
+      "name": "Huanan Industrial Materials City",
+      "zh": "华南城",
+      "area": "Longgang 龙岗",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 4.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 10 Huanancheng 华南城站; confirm hall.",
+      "address": "龙岗区平湖华南城 / Huanan City, Pinghu",
+      "highlights": "Hardware, packaging, textiles, leather and industrial supplies.",
+      "accommodation": "Day trip.",
+      "notes": "Large B2B complex; identify trade hall first."
+    },
+    {
+      "id": 29,
+      "name": "Henggang Eyewear",
+      "zh": "横岗眼镜城",
+      "area": "Longgang 龙岗",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 4.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 3 Henggang 横岗站 then walk/DiDi to selected mall.",
+      "address": "龙岗区横岗街道 / Henggang subdistrict",
+      "highlights": "Eyeglass frames, lenses, optical components and manufacturers.",
+      "accommodation": "Day trip.",
+      "notes": "Check lens prescription, quality and delivery."
+    },
+    {
+      "id": 30,
+      "name": "Haijixing Produce Logistics Park",
+      "zh": "深圳海吉星农产品物流园",
+      "area": "Longgang 龙岗",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 2.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 10 toward Pinghu 平湖 then DiDi; check current entrance.",
+      "address": "龙岗区平湖街道白坭坑社区 / Bainikeng, Pinghu",
+      "highlights": "Large wholesale produce and food logistics market.",
+      "accommodation": "Day trip.",
+      "notes": "Early trading may be more useful; ask access and opening hours."
+    },
+    {
+      "id": 31,
+      "name": "Luohu Commercial City",
+      "zh": "罗湖商业城",
+      "area": "Luohu 罗湖",
+      "tags": [
+        "Shopping",
+        "Wholesale"
+      ],
+      "time": "",
+      "con": 5.0,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 1 Luohu 罗湖站; near railway station/checkpoint.",
+      "address": "罗湖区人民南路罗湖商业城 / Luohu Commercial City near station",
+      "highlights": "Clothing, tailoring, accessories and souvenirs.",
+      "accommodation": "Day trip.",
+      "notes": "Retail bargaining; avoid counterfeit items."
+    },
+    {
+      "id": 32,
+      "name": "Qianhai MixC",
+      "zh": "万象前海",
+      "area": "Nanshan 前海",
+      "tags": [
+        "Shopping",
+        "City walk",
+        "Leisure",
+        "Family",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 5 Guiwan 桂湾站 Exit A; direct/short walk.",
+      "address": "南山区桂湾四路169号 / 169 Guiwan 4th Road",
+      "highlights": "Design-led mall, sheltered plazas, dining, seasonal decorations and evening photography.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Top evening outing, 17:00–21:00 suggested. Christmas/winter displays are seasonal; a recent social post reports 2026 winter installation, but exact event and snow times need confirmation through 一点万象 or mall WeChat.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "万象前海",
+      "sources": [
+        "https://www.sz.gov.cn/attachment/1/1575/1575342/12154823.pdf#page=5",
+        "https://www.douyin.com/video/7714846169382278838"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Luhu Arts Center",
+      "zh": "鹭湖艺术中心",
+      "area": "Longhua 龙华",
+      "tags": [
+        "Culture",
+        "City walk",
+        "Family",
+        "Leisure",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 4 Guanlan 观澜站; use DiDi/bus for last leg; station exit and live routing in Amap.",
+      "address": "龙华区观湖街道平安路与环观中路交会处东南侧 / southeast of Ping’an Rd and Huanguan Middle Rd",
+      "highlights": "Opened Jan 2026; theatre, cultural centre, library and park-integrated architecture.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "2–3h architecture visit; book performances separately and check public-space access, library hours and ticketing. Combine with Guanlan Ancient Market by short road transfer.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "鹭湖艺术中心",
+      "sources": [
+        "https://wtl.sz.gov.cn/whfw/whxw/content/post_12604362.html",
+        "https://static.nfnews.com/content/202601/19/c12089644.html?enterColumnId=12817"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Guanlan Ancient Market",
+      "zh": "观澜古墟",
+      "area": "Longhua 龙华",
+      "tags": [
+        "Heritage",
+        "City walk",
+        "Shopping",
+        "Leisure",
+        "Evening",
+        "Family",
+        "New picks"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 4 Guanlan 观澜站 Exit B, ~9 min walk; or tram Xinlan 新澜站. Holiday shuttle subject to schedule.",
+      "address": "龙华区观澜街道新东街26号（观澜古寺旁） / Xindong St, near Guanlan Ancient Temple",
+      "highlights": "Historic Hakka market lanes, restored buildings, shops and night illumination.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Late afternoon into evening; check light-show schedule, shops and event tickets rather than assume every show is running.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "观澜古墟",
+      "sources": [
+        "https://m.bendibao.com/show1000384.html"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "K11 ECOAST",
+      "zh": "K11 ECOAST 海滨文化艺术区",
+      "area": "Nanshan 蛇口",
+      "tags": [
+        "Shopping",
+        "Culture",
+        "City walk",
+        "Family",
+        "Leisure",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 12 Taiziwan 太子湾站 (A/C exits per visitor guide).",
+      "address": "南山区太子湾路56号、61号 / 56 & 61 Taiziwan Road",
+      "highlights": "Waterfront retail, design, public art, sunset and dining; opened April 2025.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "17:00–21:00 suggested. Combine with Sea World 海上世界 via metro or verified waterfront path; check exhibitions separately.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "K11 ECOAST 海滨文化艺术区",
+      "sources": [
+        "https://www.amazingshenzhen.com.cn/content/2025-05/15/content_31568805.htm",
+        "https://visitshenzhen.cn/zh-CN/metro/stations/taiziwan"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Shenzhen Natural History Museum",
+      "zh": "深圳自然博物馆",
+      "area": "Pingshan 坪山",
+      "tags": [
+        "Culture",
+        "Family",
+        "Leisure",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 16 Shabei 沙壆站 Exit D; 8–10 min walk or D53 bus.",
+      "address": "坪山区文祥路6号 / 6 Wenxiang Road, Pingshan",
+      "highlights": "Opened 28 July 2026: eight themed galleries including dinosaurs, earth, biodiversity and ecosystems.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Official hours Tue–Sun 09:30–18:00; last entry 17:30; Monday closed ordinarily. Real-name advance ticket purchase required; check holiday exceptions, foreign passport options and current price on official website. Allow 3–4h.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "深圳自然博物馆",
+      "sources": [
+        "https://www.sznhmuseum.org.cn/",
+        "https://www.sznews.com/news/content/mb/2026-07/20/content_32126928.htm"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Enshang Wetland & waterfall",
+      "zh": "恩上湿地公园、恩上瀑布",
+      "area": "Yantian 盐田",
+      "tags": [
+        "Hiking",
+        "Waterfall",
+        "Family",
+        "Leisure",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [
+        "Hotel",
+        "Apartment"
+      ],
+      "difficulty": "Easy–moderate",
+      "transport": "Metro Line 8 Haishan 海山站 → 海山路总站 → 山海专线 shuttle ¥6. Nov–Apr uphill 08:00–16:30/down 08:30–17:30; May–Oct uphill 08:00–17:30/down 08:30–18:30. Or signed uphill walk from 海山站 (allow 40–60 min).",
+      "address": "盐田区广东梧桐山国家森林公园恩上湿地景区 / Enshang wetland in Wutong National Forest Park",
+      "highlights": "Wetland lawns, reservoir views, forest and Enshang falls. Easy: 恩上湿地公园 → 恩上水库附近开放路段 → 恩上瀑布 if open; longer: 海山站 → 鸳鸯谷 → 恩上瀑布 → 恩上公路 → 恩上湿地公园; follow local signs.",
+      "accommodation": "Stay around Haishan 海山 / Yihai City 壹海城 or Dameisha 大梅沙; compare rates on booking platforms.",
+      "notes": "Allow 1–2h on upper paths or 2–4h for a hike. Water levels vary; exact height, driving quotas, route accessibility and waterfall access not verified. Avoid wet rocks, deep pools and visits during or immediately after unsafe heavy rain; verify weather, closures and last shuttle.",
+      "priority": "Top pick",
+      "city": "深圳",
+      "nav": "恩上湿地公园",
+      "sources": [
+        "https://www.yantian.gov.cn/cn/hdjl/dwzsk/ggjt/content/post_13006101.html",
+        "https://www.yantian.gov.cn/cn/zjyt/rdzt/mszt/yytxwhgsh/index.html"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Rose Coast",
+      "zh": "玫瑰海岸",
+      "area": "Dapeng 葵涌",
+      "tags": [
+        "Beach",
+        "Leisure",
+        "Family",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [
+        "Hotel",
+        "Homestay"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 8 Xichong 溪涌站 then bus/DiDi to 玫瑰海岸; check final route.",
+      "address": "大鹏新区葵涌街道溪涌社区深葵路551号 / 551 Shenkui Road",
+      "highlights": "Landscaped beach, wedding photography, coastal strolls.",
+      "accommodation": "Search 溪涌 or 葵涌 coastal hotels/homestays; rate unverified.",
+      "notes": "Paid scenic area; verify ticket price, beach rules and opening hours. Good shorter Dapeng outing; not the 西涌 surfing beach.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "玫瑰海岸",
+      "sources": [
+        "https://m.bendibao.com/tour/jingdianbao/detail.php?id=20906",
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Shayuyong Beach & village",
+      "zh": "沙鱼涌沙滩、沙鱼涌文化旅游景区",
+      "area": "Dapeng 葵涌",
+      "tags": [
+        "Beach",
+        "Heritage",
+        "Family",
+        "Leisure",
+        "New picks"
+      ],
+      "time": "",
+      "con": 3.5,
+      "price": "",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 8 溪涌 then road transfer, or E11/E26 → 葵涌中心 → M279 沙鱼涌站 (check operation).",
+      "address": "大鹏新区葵涌街道沙鱼涌文化旅游景区 / Shayuyong cultural tourist area, Kuichong",
+      "highlights": "Quiet village at a river mouth, beach, historic port heritage and coastal scenery.",
+      "accommodation": "Compare stays in Kuichong 葵涌, Guanhu 官湖 or Xichong 溪涌.",
+      "notes": "Allow 2–3h; check admission, beach swimming/visitor access and sea conditions. No definite admission amount assumed.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "沙鱼涌文化旅游景区",
+      "sources": [
+        "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566975.html",
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Nan’ao coastal town",
+      "zh": "南澳",
+      "area": "Dapeng 南澳",
+      "tags": [
+        "Beach",
+        "City walk",
+        "Leisure",
+        "Family",
+        "New picks"
+      ],
+      "time": "",
+      "con": 3,
+      "price": "",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 8 溪涌 then bus/DiDi to 南澳月亮湾; verify local bus and road conditions.",
+      "address": "大鹏新区南澳街道南澳月亮湾 / Nan’ao Moon Bay",
+      "highlights": "Coastal town base with harbour views and access to Yangmeikeng, Judiaosha, Egongwan and Xichong.",
+      "accommodation": "Search 南澳月亮湾 and 南澳海景民宿; compare rates and foreign passport registration.",
+      "notes": "Best as a 1–2 night base, not a single beach; allow separate road transfers. Check seasonal Dapeng vehicle reservations.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "南澳月亮湾",
+      "sources": [
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Egongwan Bay",
+      "zh": "鹅公湾",
+      "area": "Dapeng 南澳",
+      "tags": [
+        "Beach",
+        "Leisure",
+        "New picks"
+      ],
+      "time": "",
+      "con": 2,
+      "price": "",
+      "stay": [
+        "Homestay",
+        "Hotel"
+      ],
+      "difficulty": "Easy",
+      "transport": "Road transfer via Nan’ao; local guide suggests M321 to 鹅公村 then walk, but verify current access and service.",
+      "address": "大鹏新区南澳鹅公湾 / Egongwan, Nan’ao",
+      "highlights": "Remote scenic bay; distinct from the Xichong cliff café.",
+      "accommodation": "Stay in Nan’ao 南澳 rather than assume bay accommodation.",
+      "notes": "Access-check outing: confirm legal public beach access, last-mile road, parking and safe sea conditions. Do not rely on unofficial trails or swimming.",
+      "priority": "Check before visit",
+      "city": "深圳",
+      "nav": "鹅公湾沙滩",
+      "sources": [
+        "https://travelnews.qunar.com/qa_strategy/shenzhen-egongwan-travel-guide",
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Akanala Glass Sea Resort",
+      "zh": "阿卡那拉琉璃海沙滩",
+      "area": "Dapeng 大鹏",
+      "tags": [
+        "Beach",
+        "Leisure",
+        "Family",
+        "New picks"
+      ],
+      "time": "",
+      "con": 2.5,
+      "price": "",
+      "stay": [
+        "Hotel",
+        "Homestay"
+      ],
+      "difficulty": "Easy",
+      "transport": "Metro Line 8 溪涌 then bus/DiDi; map resort entrance, not an isolated beach pin.",
+      "address": "大鹏新区阿卡那拉琉璃海度假区（洋畴路3号洋畴湾花园附近） / Yangchou Bay area",
+      "highlights": "Scenic resort, coastal photo spots, cafés and sea views.",
+      "accommodation": "Compare resort and nearby Dapeng stays; verify whether beach access is included.",
+      "notes": "Verify day-visitor access, fees and resort rules before travelling; weather-dependent sea colour, no guarantee of public swimming.",
+      "priority": "Check before visit",
+      "city": "深圳",
+      "nav": "阿卡那拉琉璃海度假区",
+      "sources": [
+        "https://you.ctrip.com/sight/shenzhen26/145980727.html"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Evergreen Resort / Qingqing World",
+      "zh": "青青世界",
+      "area": "Nanshan 南山",
+      "tags": [
+        "Family",
+        "Leisure",
+        "Nature",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4.5,
+      "price": "",
+      "stay": [
+        "Hotel"
+      ],
+      "difficulty": "Easy",
+      "transport": "Line 5 Liwan 荔湾站 Exit B then walk through 月亮湾公园 or short DiDi.",
+      "address": "南山区南山街道荔湾社区月亮湾青青路1号 / 1 Qingqing Road",
+      "highlights": "Eco-themed park with gardens, family-friendly exhibits and nature activities.",
+      "accommodation": "Optional on-site/nearby Nanshan hotel; confirm rate and availability.",
+      "notes": "Allow 3–4h; verify current park ticket, opening times and whether specific attractions are running.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "青青世界",
+      "sources": [
+        "https://m.bendibao.com/show839870.html"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Melania Town",
+      "zh": "梅拉尼亚小镇",
+      "area": "Nanshan 南山",
+      "tags": [
+        "City walk",
+        "Family",
+        "Leisure",
+        "Shopping",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Lines 1/2 Window of the World 世界之窗站; H/I exit per user lead; follow signs.",
+      "address": "南山区深南大道9037号 / 9037 Shennan Boulevard",
+      "highlights": "European-themed streets next to Window of the World, suitable for casual photos and shopping.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Distinct from Longgang Wenbogong 文博宫; verify access and which areas require Window of the World admission.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "梅拉尼亚小镇",
+      "sources": [
+        "https://you.ctrip.com/sight/shenzhen26/148844188.html"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Blue Concept Café & Farm",
+      "zh": "Blue Concept Cafe&Farm·关於蓝",
+      "area": "Longgang 坂田",
+      "tags": [
+        "Café",
+        "Leisure",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 5 Yangmei 杨美站 Exit B (~1.2 km reported); taxi/walk. Lift to 8F then stairs to 9F per user.",
+      "address": "龙岗区坂田布龙路335号龙景科技园D栋9楼 / D tower rooftop, Longjing Science Park",
+      "highlights": "Seasonal themed rooftop café, photographs and drinks.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Optional photo stop; confirm current decoration, admission/minimum spend, hours and staircase accessibility. Not confirmed halal.",
+      "priority": "Optional",
+      "city": "深圳",
+      "nav": "关於蓝 龙景科技园D栋",
+      "sources": [
+        "https://www.openrice.com/zh/shenzhen/r-blue-concept-cafe-farm-%E9%97%9C%E6%96%BC%E8%97%8D-%E9%BE%8D%E5%B4%97-r5689671"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "FRAME Café",
+      "zh": "帧里·FRAME",
+      "area": "Longgang 坂田",
+      "tags": [
+        "Café",
+        "Leisure",
+        "Evening",
+        "New picks"
+      ],
+      "time": "",
+      "con": 4,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 5 Yangmei 杨美站 then road/walk to G building; same park as Blue Concept.",
+      "address": "龙岗区坂田街道布龙路335号龙景科技园G栋9楼（901） / G tower floor 9",
+      "highlights": "Design-focused rooftop café and photo stop, convenient to combine with Blue Concept.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Optional; check operating hours, access and spend requirement. No halal status verified.",
+      "priority": "Optional",
+      "city": "深圳",
+      "nav": "帧里 FRAME 龙景科技园G栋",
+      "sources": [
+        "https://www.openrice.com.cn/zh-cn/shenzhen/r-%E5%B8%A7%E9%87%8C-frame-%E5%9D%82%E7%94%B0-r11313120"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Bamboo House – Cliff branch",
+      "zh": "Bamboo House（悬崖店）",
+      "area": "Dapeng 西涌",
+      "tags": [
+        "Café",
+        "Leisure",
+        "Beach",
+        "New picks"
+      ],
+      "time": "",
+      "con": 2.5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Road transfer via Nan’ao to Xichong 西涌, use exact 悬崖店 branch in Amap.",
+      "address": "大鹏新区西涌片区南西路 / Nanxi Road, Xichong area",
+      "highlights": "Cliffside café, opened Jan 2026 according to Shenzhen News; broad sea and sunset views.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Book/confirm opening, spending rules and road access; distinct from Bamboo House 鹅公湾礁石店. Stay on designated viewing platforms away from cliff edges.",
+      "priority": "Optional",
+      "city": "深圳",
+      "nav": "Bamboo House 悬崖店",
+      "sources": [
+        "https://www.sznews.com/news/content/2026-01/22/content_31911855.htm",
+        "https://www.dpxq.gov.cn/ztzl/ly/dpdt/cjwt/content/post_11283514.html"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Dongli Courtyard Teahouse",
+      "zh": "何如·东篱小院（新玉路店）",
+      "area": "Bao’an 新桥",
+      "tags": [
+        "Café",
+        "Leisure",
+        "Culture",
+        "New picks"
+      ],
+      "time": "",
+      "con": 3.5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Take metro toward Shajing 沙井 or nearby station and DiDi to 新玉路16号; confirm route.",
+      "address": "宝安区新桥街道新玉路16号 / 16 Xinyu Road",
+      "highlights": "Chinese-style tea courtyard and photography; nearby outing after Depu electronics sourcing.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Optional; check opening, table/tea package and event bookings; not a confirmed halal restaurant.",
+      "priority": "Optional",
+      "city": "深圳",
+      "nav": "何如·东篱小院（新玉路店）",
+      "sources": [
+        "https://info.rsgt.com.hk/2026/03/06/shenzhen-dongli-xiaoyuan/"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Depu Shajing Electronics City",
+      "zh": "德普沙井电子城",
+      "area": "Bao’an 新桥",
+      "tags": [
+        "Shopping",
+        "Wholesale",
+        "New picks"
+      ],
+      "time": "",
+      "con": 3.5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Metro toward Shajing 沙井 then DiDi; search full market name and confirm entrance.",
+      "address": "宝安区新桥街道上星南路19号（用户提供地址；地图门牌有差异） / Shangxing South Road area",
+      "highlights": "Electronics/parts sourcing, component shops and accessories; useful alternative to Huaqiangbei in western Shenzhen.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Daytime sourcing (suggest ~10:00–16:00); confirm specific vendor stock, retail/MOQ, hours and exact door. Address variation remains unresolved.",
+      "priority": "Recommended",
+      "city": "深圳",
+      "nav": "德普沙井电子城",
+      "sources": [
+        "https://map.baidu.com/mobile/webapp/search/search/qt%3Ds%26wd%3D%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%9D%E5%AE%89%E5%8C%BA%E6%B2%99%E4%BA%95%E8%A1%97%E9%81%93%E5%BE%B7%E6%99%AE%E6%B2%99%E4%BA%95%E7%94%B5%E5%AD%90%E5%9F%8EB-A009%E3%80%81A010/"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Humen clothing wholesale cluster",
+      "zh": "兴裕服装电商批发城（虎门）",
+      "area": "Dongguan 东莞·虎门",
+      "tags": [
+        "Shopping",
+        "Wholesale",
+        "Nearby city",
+        "New picks"
+      ],
+      "time": "",
+      "con": 2.5,
+      "price": "",
+      "stay": [
+        "Hotel"
+      ],
+      "difficulty": "Easy",
+      "transport": "High-speed rail to Humen 虎门站 then DiDi to 富民布料市场 area; check current trains and exact market.",
+      "address": "东莞市虎门镇轮渡路虎门富民布料市场（人民北路）附近 / near Fumin Fabric Market, Humen, Dongguan",
+      "highlights": "Garment/fabric sourcing district outside Shenzhen; Fumin group operates established clothing and textile markets.",
+      "accommodation": "If overnight, look for Humen 虎门 hotels near the Fumin market; check actual rates.",
+      "notes": "Dedicated daytime sourcing trip. Exact 兴裕服装电商批发城 name/entrance not independently confirmed; search in Amap and call before travel. Consider established 虎门富民时装城 or 富民布料市场 if the intended market cannot be located.",
+      "priority": "Check before visit",
+      "city": "东莞",
+      "nav": "兴裕服装电商批发城 虎门富民布料市场",
+      "sources": [
+        "https://www.gdhmgc.com/class_com.asp"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Talent Park",
+      "zh": "深圳人才公园",
+      "area": "Nanshan 后海",
+      "tags": [
+        "City walk",
+        "Shopping",
+        "Evening",
+        "Leisure"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 13 Talent Park 人才公园站 or Houhai 后海; verify exit.",
+      "address": "南山区后海人才公园 / Houhai waterfront",
+      "highlights": "Lakeside skyline, photography and walk.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "17:00–21:00 suggested; see prior evening guide.",
+      "priority": "Evening guide",
+      "city": "深圳",
+      "nav": "深圳人才公园",
+      "sources": []
+    },
+    {
+      "id": 52,
+      "name": "UpperHills",
+      "zh": "深业上城",
+      "area": "Futian 福田",
+      "tags": [
+        "City walk",
+        "Shopping",
+        "Evening",
+        "Leisure"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Line 10 Donggualing 冬瓜岭站.",
+      "address": "福田区深业上城 / UpperHills",
+      "highlights": "Colourful LOFT buildings, plazas and shopping.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "16:30–21:00 suggested; see prior evening guide.",
+      "priority": "Evening guide",
+      "city": "深圳",
+      "nav": "深业上城",
+      "sources": []
+    },
+    {
+      "id": 53,
+      "name": "Shuiwei 1368 Cultural District",
+      "zh": "水围1368文化街区",
+      "area": "Futian 福田",
+      "tags": [
+        "City walk",
+        "Shopping",
+        "Evening",
+        "Leisure"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Fumin 福民站 (Line 4; check exit).",
+      "address": "福田区水围村 / Shuiwei Village",
+      "highlights": "Urban village lanes, lanterns, small shops.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "18:00–22:00 suggested; check individual shops.",
+      "priority": "Evening guide",
+      "city": "深圳",
+      "nav": "水围1368文化街区",
+      "sources": []
+    },
+    {
+      "id": 54,
+      "name": "COCO Park Futian",
+      "zh": "星河COCO Park（福田）",
+      "area": "Futian 福田",
+      "tags": [
+        "City walk",
+        "Shopping",
+        "Evening",
+        "Leisure"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Shopping Park 购物公园站 Lines 1/3.",
+      "address": "福田区星河COCO Park / Futian COCO Park",
+      "highlights": "Evening shopping, restaurants and plazas.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "Check mall and individual store closing time.",
+      "priority": "Evening guide",
+      "city": "深圳",
+      "nav": "星河COCO Park（福田）",
+      "sources": []
+    },
+    {
+      "id": 55,
+      "name": "One Avenue",
+      "zh": "卓悦中心",
+      "area": "Futian 福田",
+      "tags": [
+        "City walk",
+        "Shopping",
+        "Evening",
+        "Leisure"
+      ],
+      "time": "",
+      "con": 5,
+      "price": "",
+      "stay": [],
+      "difficulty": "Easy",
+      "transport": "Gangxia 岗厦站 Lines 1/10.",
+      "address": "福田区卓悦中心 / One Avenue",
+      "highlights": "CBD pedestrian streets, restaurants and retail.",
+      "accommodation": "Day trip; no overnight stay needed.",
+      "notes": "18:00–22:00 suggested; see prior evening guide.",
+      "priority": "Evening guide",
+      "city": "深圳",
+      "nav": "卓悦中心",
+      "sources": []
+    }
+  ],
+  "walks": [
+    [
+      "Futian civic & skyline",
+      "福田中心区城市漫步",
+      "2–4 h",
+      "Lianhuacun 莲花村 or Children’s Palace 少年宫",
+      "Shopping Park 购物公园",
+      "Lianhuashan Park 莲花山公园 → Civic Center 市民中心 → Shenzhen Museum 深圳博物馆 (check hours) → Ping An Finance Centre 平安金融中心 → Festival Avenue 节日大道",
+      "Parks, skyline, culture and cafés; optional summit viewpoint."
+    ],
+    [
+      "Nantou heritage lanes",
+      "南头古城历史漫步",
+      "2–3 h",
+      "Nantou Ancient City 南头古城 (L12)",
+      "Zhongshan Park 中山公园 (L12)",
+      "South Gate 南门 → Nantou museum 南头古城博物馆 → heritage lanes 古城街巷 → creative shops → Zhongshan Park 中山公园",
+      "Historic streets and independent cafés."
+    ],
+    [
+      "Shekou waterfront",
+      "蛇口滨海漫步",
+      "2–3 h",
+      "Sea World 海上世界 (L2/12)",
+      "Taiziwan 太子湾 (L12) or Sea World",
+      "Minghua Ship 明华轮 → Sea World Culture and Arts Center 海上世界文化艺术中心 → waterfront 滨海步道 → Taiziwan 太子湾",
+      "International restaurants and sunset. Check pedestrian access."
+    ],
+    [
+      "Shenzhen Bay birdlife",
+      "深圳湾观海漫步",
+      "2–3 h",
+      "Shenzhen Bay Park 深圳湾公园 (L9)",
+      "Shenzhen Bay Park 深圳湾公园 (return loop)",
+      "Waterfront 海滨步道 → birdwatching spots 观鸟点 → mangrove views 红树林景观 → return",
+      "Flat family outing; choose section and follow posted cycling restrictions."
+    ],
+    [
+      "OCT art & evening waterfront",
+      "华侨城艺术与夜景",
+      "3–5 h",
+      "Qiaocheng East 侨城东 (L1)",
+      "Shenzhen Bay Park 深圳湾公园 (L9)",
+      "OCT-LOFT 华侨城创意文化园 → metro/DiDi transfer → OCT Harbour 欢乐海岸 → waterfront 夜景",
+      "Art and design plus restaurants; transfer is not a continuous walking leg."
+    ],
+    [
+      "Dongmen old Shenzhen",
+      "东门老深圳漫步",
+      "2–3 h",
+      "Laojie 老街 (L1/3)",
+      "Laojie 老街 (return)",
+      "Dongmen Pedestrian Street 东门步行街 → Sun Plaza 太阳广场 → Baohua Baima 宝华白马服装城 → old lanes 老街巷",
+      "Street shopping, snacks and local atmosphere."
+    ],
+    [
+      "Huaqiangbei tech walk",
+      "华强北科技购物漫步",
+      "2–4 h",
+      "Huaqiang North 华强北 (L2/7)",
+      "Huaqiang Road 华强路 (L1)",
+      "Huaqiang North pedestrian street 华强北步行街 → SEG 赛格电子市场 → Huaqiang Electronics World 华强电子世界 → Yuanwang Digital Mall 远望数码城",
+      "Electronics, gadgets and sourcing; check shop hours."
+    ],
+    [
+      "Dapeng fortress & seaside",
+      "大鹏古城与海边漫步",
+      "3–5 h",
+      "Dapeng Fortress 大鹏所城 (bus/DiDi)",
+      "Jiaochangwei 较场尾 (bus/DiDi)",
+      "Dapeng Fortress 大鹏所城 → Dongshan Temple 东山寺 → Jiaochangwei seaside village 较场尾",
+      "Heritage plus seaside guesthouses; use short ride if needed."
+    ],
+    [
+      "Yantian seaside promenade",
+      "盐田滨海栈道漫步",
+      "2–4 h",
+      "Dameisha 大梅沙 (L8)",
+      "Xiaomeisha 小梅沙 (L8), or return",
+      "Dameisha beach 大梅沙海滨公园 → open coastal boardwalk sections 海滨栈道 → Xiaomeisha 小梅沙",
+      "Check boardwalk continuity and closures; use metro for closed segments."
+    ],
+    [
+      "Houhai skyline & Talent Park",
+      "后海人才公园漫步",
+      "2–3 h",
+      "Houhai 后海 (L2/11/13)",
+      "Dengliang 登良 (L2), or return",
+      "Coastal City 海岸城 → China Resources Tower 春笋 → Shenzhen Talent Park 深圳人才公园 → waterfront",
+      "Evening skyline, landscaped park, restaurants and photography."
+    ],
+    [
+      "Qianhai lights & shopping",
+      "万象前海夜游",
+      "1–3 h",
+      "Guiwan 桂湾 (L5)",
+      "Guiwan 桂湾",
+      "桂湾站 Guiwan → 万象前海 Qianhai MixC → 微风峡谷 central plaza",
+      "Seasonal displays; check current event timetable."
+    ],
+    [
+      "Taiziwan waterfront arts",
+      "太子湾滨海艺术漫步",
+      "2–3 h",
+      "Taiziwan 太子湾 (L12)",
+      "Sea World 海上世界 (L2/12)",
+      "K11 ECOAST 太子湾 → 海滨步道 waterfront (if open) → 海上世界 Sea World",
+      "Use metro/DiDi between areas if pedestrian path is incomplete."
+    ],
+    [
+      "Guanlan heritage & theatre",
+      "观澜古墟与鹭湖艺术中心",
+      "3–5 h",
+      "Guanlan 观澜 (L4)",
+      "鹭湖艺术中心 Luhu Arts Center (road transfer)",
+      "观澜古墟 Guanlan Ancient Market → 观澜古寺外部 → 鹭湖艺术中心 Luhu Arts Center (DiDi transfer)",
+      "Check show tickets and public access."
+    ],
+    [
+      "Bantian rooftop café pairing",
+      "坂田屋顶咖啡打卡",
+      "1–3 h",
+      "Yangmei 杨美 (L5)",
+      "Yangmei 杨美 (L5)",
+      "龙景科技园D栋 关於蓝 Blue Concept → 龙景科技园G栋 帧里 FRAME",
+      "Check business hours, lifts and admission/spend; optional photo outing."
+    ],
+    [
+      "Shajing electronics & tea",
+      "沙井电子城与东篱茶院",
+      "3–4 h",
+      "Shajing 沙井 (metro/DiDi)",
+      "新玉路16号 东篱小院 (DiDi)",
+      "德普沙井电子城 Depu → 何如·东篱小院 Dongli (road transfer)",
+      "Daytime sourcing then tea; confirm store stock and tea reservations."
+    ],
+    [
+      "Qingqing World & Melania Town",
+      "青青世界与梅拉尼亚小镇",
+      "4–6 h",
+      "Liwan 荔湾 (L5)",
+      "Window of the World 世界之窗 (L1/2)",
+      "青青世界 Qingqing World → 地铁/打车 transfer → 梅拉尼亚小镇 Melania Town",
+      "Separate tickets may apply; not a continuous walk."
+    ],
+    [
+      "Enshang upper park nature walk",
+      "恩上湿地公园与瀑布",
+      "2–3 h",
+      "Haishan 海山 (L8) + 山海专线",
+      "恩上湿地公园 shuttle stop",
+      "恩上湿地公园 Enshang → 恩上水库附近开放步道 → 恩上瀑布 if open → 恩上湿地公园",
+      "Use marked paths only; check last shuttle and weather."
+    ],
+    [
+      "UpperHills LOFT evening",
+      "深业上城夜游",
+      "1–2 h",
+      "Donggualing 冬瓜岭 (L10)",
+      "Donggualing 冬瓜岭",
+      "深业上城 UpperHills → LOFT小镇 → 商场 plazas",
+      "Photo walk and shopping."
+    ],
+    [
+      "Civic Center to One Avenue",
+      "市民中心与卓悦中心",
+      "2–3 h",
+      "Civic Center 市民中心",
+      "Gangxia 岗厦",
+      "市民中心 Civic Center → 卓悦中心 One Avenue → 岗厦 Gangxia",
+      "Use live directions between CBD sites."
+    ],
+    [
+      "Talent Park & Shenzhen Bay MixC",
+      "人才公园与深圳湾万象城",
+      "2–3 h",
+      "Talent Park 人才公园 (L13)",
+      "Houhai 后海",
+      "深圳人才公园 Talent Park → 深圳湾万象城 Shenzhen Bay MixC → 后海 Houhai",
+      "Evening skyline and shopping."
+    ],
+    [
+      "Shuiwei cultural lanes",
+      "水围文化夜游",
+      "1–2 h",
+      "Fumin 福民",
+      "Fumin 福民",
+      "水围1368文化街区 Shuiwei 1368 → 水围村 urban village lanes",
+      "Check halal food separately."
+    ]
+  ]
+};const D=DATA.destinations,W=DATA.walks;const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const amap=(s,city='深圳')=>'https://uri.amap.com/search?keyword='+encodeURIComponent(s)+'&city='+encodeURIComponent(city);const maps=(s,city='深圳')=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s+' '+(city==='东莞'?'Dongguan':'Shenzhen')+' China');const nav=d=>amap(d.nav||d.zh,d.city||'深圳');const google=d=>maps(d.name+' '+d.zh,d.city||'深圳');const trip='https://us.trip.com/hotels/list?city=30';const ext=(u,t,cls='')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};const load=(k,def)=>{try{return JSON.parse(localStorage.getItem(k))??def}catch(e){return def}};let saved=new Set(load('szsaved',[])),comp=new Set(load('szcomp',[])),cat='All';const categories=['All','New picks','Evening','Beach','Hiking','Waterfall','Nature','Leisure','Family','City walk','Heritage','Culture','Café','Shopping','Wholesale','Nearby city','Cycling','Adventure'];function showView(v){document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==v);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===v));if(v==='compare')renderCompare();if(v==='evening')renderEvening();if(v==='planner')renderSaved();window.scrollTo({top:0,behavior:'instant'})}document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>showView(b.dataset.view));function notify(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>$('toast').hidden=true,2200)}async function copy(t){try{await navigator.clipboard.writeText(t);notify('Copied Chinese navigation text')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy');notify('Copied')}catch(e){notify('Copy unavailable; select the text manually')}a.remove()}}function chips(){ $('chips').innerHTML=categories.map(c=>`<button data-cat="${c}" class="${c===cat?'active':''}">${c==='Family'?'Family outing':c}</button>`).join('');$('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>{cat=b.dataset.cat;chips();render()})}function min(s){return s?parseInt(s):Infinity}function price(d){return d.price?'¥'+d.price.replace('-','–')+(d.id===6?'+':''):(d.stay.length?'Check live rates':'Day trip')}function time(d){return d.time?d.time.replace('-','–')+' min':'Not estimated'}function art(d){const type=d.tags[0];let bg='#dce8db',shape='<path d="M0 110 90 24 150 75 230 12 320 105 400 40 500 110V130H0Z" fill="#80ad90"/><path d="M0 115 105 82 190 116 285 65 390 115 500 78V130H0Z" fill="#427d67"/>';if(type==='Beach'){bg='#d9ebe9';shape='<circle cx="405" cy="25" r="23" fill="#f0cd89"/><path d="M0 82Q85 58 170 82T340 82T500 74V130H0Z" fill="#76b8bc"/><path d="M0 105Q150 77 270 110T500 100V130H0Z" fill="#e6cda2"/>'}else if(type==='Shopping'||type==='City walk'||type==='Heritage'){bg='#ece6d9';shape='<g fill="#8d9d8b"><rect x="80" y="51" width="49" height="79"/><rect x="143" y="24" width="42" height="106"/><rect x="208" y="68" width="65" height="62"/><rect x="291" y="38" width="46" height="92"/><rect x="350" y="12" width="38" height="118"/><rect x="400" y="64" width="55" height="66"/></g><path d="M0 119H500V130H0Z" fill="#b6c7a9"/>'}return `<div class="art" style="background:${bg}"><svg viewBox="0 0 500 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${shape}</svg><span>${esc(d.area)}</span></div>`}function render(){let q=$('search').value.trim().toLowerCase(),st=$('stay').value,b=+$('budget').value,c=+$('convenience').value,diff=$('difficulty').value;let ds=D.filter(d=>(cat==='All'||d.tags.includes(cat))&&(!q||JSON.stringify(d).toLowerCase().includes(q))&&(!st||(st==='Day trip'?(!d.stay.length||d.con>=4||d.id===7):d.stay.includes(st)))&&(!b||!d.price||min(d.price)<=b)&&d.con>=c&&(!diff||d.difficulty===diff)&&(!$('priority').value||d.priority===$('priority').value));let s=$('sort').value;if(s==='new')ds.sort((a,b)=>Number(b.tags.includes('New picks'))-Number(a.tags.includes('New picks'))||Number(b.priority==='Top pick')-Number(a.priority==='Top pick'));if(s==='con')ds.sort((a,b)=>b.con-a.con);if(s==='price')ds.sort((a,b)=>min(a.price)-min(b.price));if(s==='time')ds.sort((a,b)=>min(a.time)-min(b.time));if(s==='name')ds.sort((a,b)=>a.name.localeCompare(b.name));$('count').textContent=`${ds.length} of ${D.length} destinations`;$('cards').innerHTML=ds.length?ds.map(card).join(''):'<div class="empty">No matching destinations. Try widening the filters.</div>';updateCount()}
+function card(d){return `<article class="card">${art(d)}<div class="cardbody"><h3>${esc(d.name)}</h3><div class="zh">${esc(d.zh)}</div>${d.priority?`<div class="detail"><b>Recommendation</b>${esc(d.priority)}</div>`:''}<div>${d.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="metrics"><div>Travel<strong>${esc(time(d))}</strong></div><div>Stay / night<strong>${esc(price(d))}</strong></div><div>Convenience<strong>${d.con}/5</strong></div></div><p>${esc(d.highlights)}</p><details><summary>Transport, stay & navigation</summary><div class="detail"><b>Address / 地址</b>${esc(d.address)}</div><div class="detail"><b>Metro & road transport</b>${esc(d.transport)}</div><div class="detail"><b>Stay / accommodation</b>${esc(d.accommodation)}</div><div class="detail"><b>Difficulty & planning notes</b>${esc(d.difficulty)} · ${esc(d.notes)}</div><div class="links">${ext(nav(d),'Amap 高德地图')}${ext(google(d),'Google Maps')}${(d.extraNav||[]).map(([title,keyword])=>ext(amap(keyword,d.city||'深圳'),title)).join('')}${d.stay.length?ext(d.city==='东莞'?'https://www.trip.com/hotels/':trip,'Trip.com hotel search')+ext('https://www.tujia.com/','Tujia 民宿'):''}</div>${d.sources?.length?`<div class="detail"><b>Source links · checked 16 Dec 2026</b><div class="links">${d.sources.map((s,i)=>ext(s,"Source "+(i+1))).join("")}</div></div>`: ""}<p class="tiny muted">Hotel links open provider search/home pages; use the Chinese stay area above. No live quotes are embedded.</p><button class="copy" data-copy="${esc((d.nav||d.zh)+' '+d.address)}">Copy Chinese address</button></details><div class="actions"><button class="${saved.has(d.id)?'active':''}" data-save="${d.id}">${saved.has(d.id)?'✓ Saved':'+ Save'}</button><button class="${comp.has(d.id)?'active':''}" data-comp="${d.id}">${comp.has(d.id)?'✓ Compare':'+ Compare'}</button>${ext(nav(d),'Navigate ↗')}</div></div></article>`}
+function renderEvening(){$('eveningcards').innerHTML=D.filter(d=>d.tags.includes('Evening')).map(card).join('')}
+$('eveningfilter').onclick=()=>{$('reset').click();cat='Evening';chips();render();showView('explore')};function updateCount(){$('savedcount').textContent=saved.size?`(${saved.size})`:'';store('szsaved',[...saved]);store('szcomp',[...comp])}document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.save){let i=+b.dataset.save;saved.has(i)?saved.delete(i):saved.add(i);render();renderSaved();if(!$('evening').hidden)renderEvening()}if(b.dataset.comp){let i=+b.dataset.comp;comp.has(i)?comp.delete(i):comp.add(i);render();if(!$('evening').hidden)renderEvening()}if(b.dataset.copy)copy(b.dataset.copy);if(b.dataset.copyId)copy($(b.dataset.copyId).value)});function renderCompare(){let ds=comp.size?D.filter(d=>comp.has(d.id)):D;$('comparison').innerHTML=`<table><thead><tr><th>Destination</th><th>Type</th><th>From Futian</th><th>Convenience /5</th><th>Stay /night</th><th>Difficulty</th><th>Transport</th></tr></thead><tbody>${ds.map(d=>`<tr><td><strong>${esc(d.name)}</strong><br>${esc(d.zh)}</td><td>${esc(d.tags.join(', '))}</td><td>${esc(time(d))}</td><td>${d.con}</td><td>${esc(price(d))}</td><td>${esc(d.difficulty)}</td><td>${esc(d.transport)}</td></tr>`).join('')}</tbody></table>`}$('allcompare').onclick=$('clearcompare').onclick=()=>{comp.clear();renderCompare();render()};function renderSaved(){$('saved').innerHTML=saved.size?D.filter(d=>saved.has(d.id)).map(d=>`<div class="saved-row"><div><strong>${esc(d.name)}</strong><div class="muted">${esc(d.zh)} · ${esc(time(d))}</div>${ext(nav(d),'Amap')}</div><button data-save="${d.id}">Remove</button></div>`).join(''):'<p class="muted">No saved places yet. Use + Save on destination cards.</p>';updateCount()}function num(k){return Math.max(0,Number($(k).value)||0)}function calc(){let r=num('nights')*num('room')*num('rooms'),o=(num('nights')+1)*num('people')*num('daily')+num('extra');$('roomtotal').textContent='¥'+r.toLocaleString();$('othertotal').textContent='¥'+o.toLocaleString();$('totalcost').textContent='¥'+(r+o).toLocaleString();$('budgetwarning').textContent=num('room')>500?'Room price exceeds your default ¥500 cap.':'Estimates only; not a booking quotation.';return r+o}['nights','room','rooms','people','daily','extra'].forEach(k=>$(k).addEventListener('input',calc));$('exportplan').onclick=()=>{let t='# Shenzhen weekend plan\n\nDeparture: '+($('date').value||'Not selected')+'\nEstimated total: ¥'+calc()+'\n\n'+D.filter(d=>saved.has(d.id)).map(d=>`## ${d.name} ${d.zh}\n- Address: ${d.address}\n- Transport: ${d.transport}\n- Stay: ${d.accommodation}\n- Navigation: ${nav(d)}\n`).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/markdown;charset=utf-8'}));a.download='Shenzhen_Weekend_Plan.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};function renderWalks(){$('walkcards').innerHTML=W.map(w=>`<article class="walk"><div class="walktop"><div><h3>${esc(w[0])}</h3><div class="zh">${esc(w[1])}</div></div><span class="pill">${esc(w[2])}</span></div><p class="muted"><b>Start:</b> ${esc(w[3])}<br><b>End:</b> ${esc(w[4])}</p><div class="steps">${w[5].split(' → ').map(s=>`<div class="stop">${esc(s)} · ${ext(amap(s),'Map')}</div>`).join('')}</div><p>${esc(w[6])}</p><button data-copy="${esc(w[5])}">Copy bilingual route</button></article>`).join('')};const checks=['Select dates and number of guests','Confirm all-in nightly cost ≤ ¥500','Confirm foreign passport registration and cancellation','Check recent reviews, cleanliness and private bathroom','Confirm sea view, kitchen and walking distance','Verify transit, trailhead, opening hours and reservations','Check weather, tides, daylight and trail safety'];$('checks').innerHTML=checks.map((c,i)=>`<label><input type="checkbox" data-check="${i}">${esc(c)}</label>`).join('');let checked=load('szchecks',[]);document.querySelectorAll('[data-check]').forEach(x=>{x.checked=checked.includes(+x.dataset.check);x.onchange=()=>store('szchecks',[...document.querySelectorAll('[data-check]:checked')].map(x=>+x.dataset.check))});['search','stay','budget','convenience','difficulty','priority','sort'].forEach(k=>$(k).addEventListener(k==='search'?'input':'change',render));$('reset').onclick=()=>{cat='All';$('search').value='';$('stay').value='';$('budget').value='500';$('convenience').value='0';$('difficulty').value='';$('priority').value='';$('sort').value='recommended';chips();render()};$('total').textContent=D.length;$('walktotal').textContent=W.length;chips();render();renderWalks();calc();renderSaved();renderCompare();
+</script></body></html>
